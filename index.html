@@ -1,0 +1,26 @@
+<html> <head> <link rel="stylesheet" href="style.css"> <title>Giftech Report Generator</title> </head> <body> <h1>Giftech Report Generator</h1> <form id="reportForm"> <label>School Name</label> <input type="text" id="schoolName">
+
+<label>Course Name</label>
+<input type="text" id="courseName">
+
+<label>Tutors</label>
+<input type="text" id="tutors">
+
+<label>Upload Score Sheet</label>
+<input type="file" id="scoreSheet" accept=".xlsx,.xls">
+
+<label>Exceeding Expectation Percent</label>
+<input type="number" id="rateExceed">
+
+<label>Meet Expectation Percent</label>
+<input type="number" id="rateMeet">
+
+<label>Approaching Percent</label>
+<input type="number" id="rateApproach">
+
+<label>Below Percent</label>
+<input type="number" id="rateBelow">
+
+<button type="button" onclick="generate()">Generate Reports</button>
+
+</form> <script src="script.js"></script> </body> </html>
